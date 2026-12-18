@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Система учета оборудования (Equipment Inventory System)
 
 Учебный проект по дисциплине "Управление программными проектами".
@@ -12,6 +11,3 @@
 - Python 3.11 / Django
 - SQLite
 - Git Flow
-=======
-# equipment-tracker
->>>>>>> d91d7a3359e15880162df3078b10d80da311673b
